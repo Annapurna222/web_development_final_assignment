@@ -1,0 +1,27 @@
+.item{
+    background-color:skyblue;
+    height:20vh;
+    width: 30vw ;
+    border: 2px solid  gold;
+    color: #db0b0bd4;
+    margin: 20px;
+    padding: 5px;
+    font-weight: bolder;
+    order: 0;
+
+}
+
+.container{
+  display: flex;
+
+    flex-direction:row ;  
+    flex-wrap: wrap;  
+
+    justify-content: center;  
+
+    align-items:center ;
+
+    align-content:center ;
+
+    height: 90vh;
+}

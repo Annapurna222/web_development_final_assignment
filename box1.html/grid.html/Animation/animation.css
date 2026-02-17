@@ -1,0 +1,31 @@
+div {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    animation-name: changeColor;
+    animation-duration: 4s;
+
+}
+
+    {
+    @keyframes changeColor {
+
+        /* from{background-color: red;} */
+        /* to {background-color: purple;} */
+        0% {
+            background-color: aqua;
+        }
+
+        25% {
+            background-color: blue;
+        }
+
+        50% {
+            background-color: pink;
+        }
+
+        100% {
+            background-color: black
+        }
+    }
+}

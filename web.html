@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+
+    <body>
+        <!DOCTYPE html>
+        <html lang="en">
+
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>All HTML Form Inputs with Validation</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    background: #f4f6f8;
+                    margin: 0;
+                    padding: 20px;
+                }
+
+                form {
+                    background: #fff;
+                    padding: 25px;
+                    max-width: 800px;
+                    margin: auto;
+                    border-radius: 10px;
+                    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                }
+
+                h2 {
+                    text-align: center;
+                    color: #333;
+                }
+
+                div {
+                    margin-bottom: 15px;
+                }
+
+                label {
+                    display: inline-block;
+                    width: 180px;
+                    font-weight: bold;
+                    color: #444;
+                    vertical-align: top;
+                }
+
+                input,
+                select,
+                textarea {
+                    padding: 6px;
+                    width: 250px;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                }
+
+                textarea {
+                    width: 350px;
+                    height: 100px;
+                    resize: vertical;
+                }
+
+                input[type="submit"],
+                input[type="reset"] {
+                    width: auto;
+                    padding: 8px 15px;
+                    cursor: pointer;
+                    background: #007bff;
+                    color: white;
+                    border: none;
+                    border-radius: 4px;
+                }
+
+                input[type="reset"] {
+                    background: #dc3545;
+                }
+
+                input[type="submit"]:hover {
+                    background: #0056b3;
+                }
+
+                input[type="reset"]:hover {
+                    background: #b02a37;
+                }
+
+                .checkbox-group,
+                .radio-group {
+                    display: inline-block;
+                }
+
+                .checkbox-group label,
+                .radio-group label {
+                    width: auto;
+                    font-weight: normal;
+                    margin-right: 10px;
+                }
+            </style>
+        </head>
+
+        <body>
+
+            <h2>All HTML Input Types with Validation</h2>
+
+            <form action="" method="POST" enctype="multipart/form-data">
+
+                <!-- TEXT -->
+                <div>
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required autofocus placeholder="Enter username"
+                        minlength="3" maxlength="15" pattern="^[A-Za-z][A-Za-z0-9_]{2,14}$"
+                        title="Start with a letter, 3–15 characters, letters/numbers/_ only">
+                </div>
+
+                <!-- PASSWORD -->
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter password"
+                        minlength="8" pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$"
+                        title="At least 8 characters with uppercase, lowercase, number, and symbol">
+                </div>
+
+                <!-- EMAIL -->
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com"
+                        title="Enter a valid email address">
+                </div>
+
+                <!-- TEL -->
+                <div>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1-234-567-8901" pattern="^\+?[0-9\-]{7,15}$"
+                        title="Enter a valid phone number (digits or dashes only)">
+                </div>
+
+                <!-- URL -->
+                <div>
+                    <label for="website">Website</label>
+                    <input type="url" id="website" name="website" placeholder="https://example.com"
+                        pattern="https?://.+" title="URL must start with http:// or https://">
+                </div>
+
+                <!-- NUMBER -->
+                <div>
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="1" max="100" step="1" required placeholder="18"
+                        title="Enter a number between 1 and 100">
+                </div>
+
+                <!-- RANGE -->
+                <div>
+                    <label for="rating">Rating (1–10)</label>
+                    <input type="range" id="rating" name="rating" min="1" max="10" step="1" value="5">
+                </div>
+
+                <!-- DATE -->
+                <div>
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" min="1900-01-01" max="2025-12-31" required>
+                </div>
+
+                <!-- TIME -->
+                <div>
+                    <label for="time">Preferred Time</label>
+                    <input type="time" id="time" name="time">
+                </div>
+
+                <!-- MONTH -->
+                <div>
+                    <label for="month">Select Month</label>
+                    <input type="month" id="month" name="month">
+                </div>
+
+                <!-- WEEK -->
+                <div>
+                    <label for="week">Select Week</label>
+                    <input type="week" id="week" name="week">
+                </div>
+
+                <!-- DATETIME LOCAL -->
+                <div>
+                    <label for="appointment">Appointment</label>
+                    <input type="datetime-local" id="appointment" name="appointment">
+                </div>
+
+                <!-- COLOR -->
+                <div>
+                    <label for="color">Favorite Color</label>
+                    <input type="color" id="color" name="color" value="#00aaff">
+                </div>
+
+                <!-- CHECKBOX -->
+                <div>
+                    <label>Interests</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="coding" name="interests" value="coding">
+                        <label for="coding">Coding</label>
+
+                        <input type="checkbox" id="music" name="interests" value="music">
+                        <label for="music">Music</label>
+
+                        <input type="checkbox" id="sports" name="interests" value="sports">
+                        <label for="sports">Sports</label>
+                    </div>
+                </div>
+
+                <!-- RADIO BUTTON -->
+                <div>
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <input type="radio" id="male" name="gender" value="male" required>
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other" name="gender" value="other">
+                        <label for="other">Other</label>
+                    </div>
+                </div>
+
+                <!-- SELECT -->
+                <div>
+                    <label for="country">Country</label>
+                    <select id="country" name="country" required>
+                        <option value="">-- Select Country --</option>
+                        <option value="us">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="in">India</option>
+                        <option value="ca">Canada</option>
+                    </select>
+                </div>
+
+                <!-- SELECT MULTIPLE -->
+                <div>
+                    <label for="skills">Skills (multiple)</label>
+                    <select id="skills" name="skills[]" multiple size="4" required>
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="js">JavaScript</option>
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                    </select>
+                </div>
+
+                <!-- DATALIST -->
+                <div>
+                    <label for="browser">Favorite Browser</label>
+                    <input list="browsers" id="browser" name="browser" placeholder="Choose or type...">
+                    <datalist id="browsers">
+                        <option value="Chrome">
+                        <option value="Firefox">
+                        <option value="Edge">
+                        <option value="Safari">
+                        <option value="Opera">
+                    </datalist>
+                </div>
+
+                <!-- TEXTAREA -->
+                <div>
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message here..." minlength="10"
+                        maxlength="300" required title="Message should be 10–300 characters long"></textarea>
+                </div>
+
+                <!-- HIDDEN -->
+                <input type="hidden" name="user_id" value="12345">
+
+                <!-- READONLY -->
+                <div>
+                    <label for="readonly">Readonly Field</label>
+                    <input type="text" id="readonly" name="readonly" value="Readonly Example" readonly>
+                </div>
+
+                <!-- DISABLED -->
+                <div>
+                    <label for="disabled">Disabled Field</label>
+                    <input type="text" id="disabled" name="disabled" value="Disabled Example" disabled>
+                </div>
+
+                <!-- FILE -->
+                <div>
+                    <label for="file">Upload File</label>
+                    <input type="file" id="file" name="file" accept=".jpg,.png,.pdf" required>
+                </div>
+
+                <!-- BUTTON -->
+                <div>
+                    <label for="button">Click Button</label>
+                    <input type="button" id="button" value="Click Me" onclick="alert('Button clicked!')">
+                </div>
+
+                <!-- RESET & SUBMIT -->
+                <div>
+                    <label></label>
+                    <input type="submit" value="Submit Form">
+                    <input type="reset" value="Reset Form">
+                </div>
+
+            </form>
+
+        </body>
+
+        </html>
+
+    </body>
+
+    </html>
+
+</body>
+
+</html>

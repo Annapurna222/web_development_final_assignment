@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: #222;
+    padding: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1.5fr 1.5fr 1fr;
+    grid-template-rows: 60px 200px 80px 140px 60px;
+    grid-template-areas:
+        "header header header header"
+        "content1 box3 box3 sidebar"
+        "content1 box4 box4 sidebar"
+        "middle middle middle sidebar"
+        "box6 box7 box8 sidebar"
+        "footer footer footer footer";
+}
+
+
+.container > div,
+header,
+footer,
+aside {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    border: 2px solid white;
+}
+
+.header {
+    grid-area: header;
+    background: #6a2dbd;
+}
+
+.content1 {
+    grid-area: content1;
+    background: #0a2cff;
+}
+
+.box3 {
+    grid-area: box3;
+    background: #111;
+}
+
+.box4 {
+    grid-area: box4;
+    background: #111;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #0a2cff;
+}
+
+.middle {
+    grid-area: middle;
+    background: #8a2b8f;
+}
+
+.box6 {
+    grid-area: box6;
+    background: #111;
+}
+
+.box7 {
+    grid-area: box7;
+    background: #111;
+}
+
+.box8 {
+    grid-area: box8;
+    background: #111;
+}
+
+.footer {
+    grid-area: footer;
+    background: #6a2dbd;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <header class="header">Header</header>
+    <div class="content1">1</div>
+    <div class="box3">3</div>
+    <div class="box4">4</div>
+    <aside class="sidebar">Sidebar</aside>
+    <div class="middle"> </div>
+    <div class="box6">6</div>
+    <div class="box7">7</div>
+    <div class="box8">8</div>
+    <footer class="footer">Footer</footer>
+</div>
+</body>
+</html>

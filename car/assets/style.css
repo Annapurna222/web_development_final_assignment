@@ -1,0 +1,51 @@
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+body {
+    background-image: url("background.png");
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    position: relative;
+    background-position: center;
+}
+
+.sun {
+    position: absolute;
+    top: 80px;
+    left: 100px;
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+
+    animation: sun-spin 6s linear infinite;
+}
+
+img {
+    position: absolute;
+    height: 200px;
+    width: 200px;
+}
+
+@keyframes sun-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.car {
+    position: absolute;
+    bottom: 0px;
+
+
+
+    animation: car-move 3s ease-out infinite;
+
+}

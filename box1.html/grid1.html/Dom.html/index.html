@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Complete DOM All-in-One</title>
+    <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+    <h1 id="title">DOM Tree Structure Demo
+        <span>Session-1</span>
+    </h1>
+
+    <!--GRANDPARENT NODE-->
+    <div id="grandParent" class="container">
+        <h2>Grandparent (DIV)</h2>
+
+        <!--PARENT NODE-->
+        <div id="parent" class="container">
+            <h3>Parent (DIV)</h3>
+
+            <!-- CHILD ELEMENT NODES -->
+            <p class="child">Child Paragraph 1</p>
+            <p class="child">Child Paragraph 2</p>
+
+            <!--LIST FOR NODE VISUALIZATION-->
+            <div id="listContainer">
+                <h4>UL → LI → Text Nodes</h4>
+
+                <ul id="nodeList">
+                    <li class="listItem">Node Item 1</li>
+                    <li class="listItem">Node Item 2</li>
+                    <li class="listItem">Node Item 3</li>
+                </ul>
+
+                <button id="addItem">Add Node</button>
+                <button id="removeItem">Remove Node</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ATTRIBUTE NODES -->
+    <img id="image" src="data:image/png;base64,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" alt="demo image" />
+    <br />
+    <input type="text" id="inputBox" value="Initial Value" />
+
+    <br /><br />
+    <button id="manipulateBtn">Manipulate DOM</button>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

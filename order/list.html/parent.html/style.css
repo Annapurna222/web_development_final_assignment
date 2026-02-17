@@ -1,0 +1,27 @@
+.parent {
+    width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+.parent .child {
+    padding: 10px;
+}
+
+.parent .child .sub-child {
+    background: #1b8a5f;
+    color: white;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.parent .child .sub-child:hover {
+    background: #166f4c;
+    transition: 0.3s;
+    cursor: pointer;
+}
